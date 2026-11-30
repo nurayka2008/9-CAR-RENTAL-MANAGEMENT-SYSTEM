@@ -1,10 +1,10 @@
-<<<<<<< HEAD
-# CASE 09 — Car Rental Management System (Автокөлік жалдау)
+ HEAD
+ CASE 09 — Car Rental Management System (Автокөлік жалдау)
 
 SQL және деректер қорын басқару пәні бойынша қорытынды жоба.
 ДҚБЖ: PostgreSQL 18. Деректер кезеңі: 01.12.2025 – 27.11.2026, 10 филиал, 44 көлік.
 
-## Жоба құрылымы
+ Жоба құрылымы
 
 ```
 car-rental-management-system/
@@ -23,7 +23,7 @@ car-rental-management-system/
 └── presentation/                 — №8 Презентация
 ```
 
-## Іске қосу реті (pgAdmin)
+ Іске қосу реті (pgAdmin)
 
 1. `CREATE DATABASE car_rental;`
 2. `car_rental` базасында Query Tool ашып, `database/01_create_tables.sql` орындау (F5).
@@ -31,7 +31,7 @@ car-rental-management-system/
 4. `queries/queries.sql` ішіндегі сұрауларды бір-бірлеп орындау.
    Соңғы бөлім (ALTER, UPDATE, DELETE, DROP) деректерді өзгертеді — оны ең соңында орындау керек.
 
-## Деректер көлемі
+ Деректер көлемі
 
 branches 10, employees 30, car_categories 10, car_brands 15, car_models 33, cars 44,
 customers 250, rentals 547, rental_details 905, insurance 334, payments 674,
