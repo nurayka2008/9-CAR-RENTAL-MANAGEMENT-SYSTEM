@@ -200,8 +200,3 @@ FROM employees e
 RIGHT JOIN branches br ON br.branch_id = e.branch_id
 GROUP BY br.branch_name
 ORDER BY қызметкер_саны DESC;
-
-DROP TABLE IF EXISTS cancelled_rentals_backup;
-
-ROLLBACK;
-
