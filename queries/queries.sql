@@ -173,16 +173,6 @@ WHERE r.status = 'Completed'
 ORDER BY r.start_at DESC
 LIMIT 20;
 
-SELECT rp.repair_id, c.plate_number, cu.full_name AS клиент, rp.damage_type, rp.severity, rp.repair_cost,
-       COALESCE(i.coverage_type, 'Сақтандырусыз') AS сақтандыру, rp.paid_by, e.full_name AS тексерген
-FROM repairs rp
-JOIN rentals r ON r.rental_id = rp.rental_id
-JOIN customers cu ON cu.customer_id = r.customer_id
-JOIN cars c ON c.car_id = rp.car_id
-JOIN employees e ON e.employee_id = rp.inspected_by
-LEFT JOIN insurance i ON i.rental_id = r.rental_id
-ORDER BY rp.repair_cost DESC;
-
 SELECT cu.full_name, cu.city, cu.registered_at
 FROM customers cu
 LEFT JOIN rentals r ON r.customer_id = cu.customer_id
